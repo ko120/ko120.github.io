@@ -17,12 +17,12 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-**Research Interests: World Models, Machine Learning Research Agents, Reinforcement Learning**
+I am an M.S. student at the University of Washington, advised by Prof. [Sherry Yang](https://sherryy.github.io/) (NYU), working on AI research agents, world models, and trustworthy AI. Previously, I conducted research with Prof. [Huan Zhang](https://www.huan-zhang.com/) (UIUC) on LLM reasoning and safety, and with Prof. [David I. Inouye](https://www.davidinouye.com/) (Purdue) on statistical machine learning. I received my B.S. from Purdue University with distinction and was twice selected as an NSF Summer Research Fellow, advised by Prof. [Siva Theja Maguluri](https://sites.google.com/site/sivatheja/) (Georgia Tech) and Prof. [Lin Tan](https://www.cs.purdue.edu/homes/lintan/) (Purdue).
 
-Welcome! I’m an M.S. student at the University of Washington. I’m fortunate to be advised by Prof. [Sherry Yang](https://sherryy.github.io/). My research focuses on **world models and machine learning research agents**, at the intersection of large language models and reinforcement learning. I’m interested in how agents can predict the outcomes of their actions to guide experimentation and learn more efficiently. Our recent work, [MLE-World](https://mle-world.github.io/), develops a learned world model that predicts execution feedback from code and task context to guide machine learning experiments.
+Research I have led:
 
-I graduated from Purdue University with **distinction**. I have been fortunate to collaborate with Prof. <a href="https://www.huan-zhang.com/">Huan Zhang</a> (UIUC) on the intersection of LLMs and RL, and with Prof. <a href="https://www.davidinouye.com/">David I. Inouye</a> (Purdue) on statistical machine learning.
+* **AI Scientist.** I built a machine learning engineering scientist with a learned world model to resolve the execution cost bottleneck. The 4B world model predicts experiment outcomes (error traces, training logs, and validation scores) without running code, matching real runs on 77.9% of held out programs compared to 41.1% for much larger prompted models, and enables confidence gated test time scaling that improves agent performance while cutting real execution time by 24% to 46% ([MLE-World](https://mle-world.github.io/)).
+* **Trustworthy AI.** I jointly led a comprehensive open source benchmark for evaluating chain of thought monitorability in LLMs and long horizon tool calling agents under concealment stress tests ([MonitorBench](https://arxiv.org/abs/2603.28590), COLM 2026). I also investigated the fragility of benchmark contamination detection in reasoning models, showing that CoT SFT contamination leaves memorization detectors near random and that RL post training (GRPO/PPO) can theoretically conceal prior contamination ([Fragility of Contamination Detection](https://arxiv.org/abs/2510.02386), ICLR 2026).
+* **Reinforcement Learning.** I proposed training RL agents on episodes in reverse order to strengthen goal directed reward signals and improve sample efficiency across policy gradient algorithms ([Backward Curriculum RL](https://arxiv.org/abs/2212.14214), IEEE RO-MAN 2023 Oral).
 
-I was grateful to be selected twice for NSF-funded summer research programs, advised by Prof. <a href="https://sites.google.com/site/sivatheja/">Siva Theja Maguluri</a> (Georgia Tech) and Prof. <a href="https://www.cs.purdue.edu/homes/lintan/">Lin Tan</a> (Purdue).
-
-I’m open to collaboration—please email me if you’d like to discuss ideas.
+I’m open to collaboration. Please email me if you’d like to discuss ideas.
